@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jajan Yuk di UMKM UMC</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="icon" href="assets/images/logo/logo-kelompok.png" type="image/png" />
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="assets/images/logo/logo-kelompok.png" alt="Logo Kelompok" width="40" />
+                <span>Jajan Yuk di <span class="highlight">UMKM UMC</span></span>
+            </div>
+            
+            <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Beranda</a></li>
+    <li><a href="#jajanan">Daftar Jajanan</a></li>
+    <li><a href="#lokasi">📍 Lokasi</a></li>
+    <li><a href="#tentang">Tentang</a></li>
+    <li><a href="#kontak">Kontak</a></li>
+</ul>
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <div class="hero-header">
+            <div class="hero-logo">
+                <img src="assets/images/logo/logo-kelompok.png" alt="Logo Jajan Yuk di UMKM UMC" />
+            </div>
+            <div class="hero-title">
+                <h1>Jajan Yuk di <br /><span class="highlight">UMKM UMC</span></h1>
+            </div>
+        </div>
+        <p>Temukan jajanan favoritmu di sekitar kampus <strong>Universitas Muhammadiyah Cirebon</strong></p>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Cari jajanan favorit..." />
+            <button onclick="searchFood()"><i class="fas fa-search"></i></button>
+        </div>
+        <div class="hero-stats">
+            <div>
+                <span class="number">10+</span>
+                <span>UMKM</span>
+            </div>
+            <div>
+                <span class="number">50+</span>
+                <span>Menu</span>
+            </div>
+            <div>
+                <span class="number">4.8</span>
+                <span>Rating</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="makanan">🍚 Makanan</button>
+                <button class="filter-btn" data-filter="minuman">🥤 Minuman</button>
+                <button class="filter-btn" data-filter="snack">🍿 Snack</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="jajanan" class="jajanan-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>🍽️ Daftar Jajanan</h2>
+                <p>Rekomendasi kuliner terbaik di sekitar kampus UMC</p>
+            </div>
+            <div class="jajanan-grid" id="jajananGrid">
+                <!-- Data akan di-generate oleh JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang" class="tentang-section">
+        <div class="container">
+            <div class="tentang-content">
+                <div class="tentang-text">
+                    <h2>Tentang <span class="highlight">Kami</span></h2>
+                   <p>
+    <strong>Jajan Yuk di UMKM UMC</strong> adalah platform digital yang membantu mahasiswa
+    Universitas Muhammadiyah Cirebon menemukan berbagai pilihan jajanan dan makanan
+    di sekitar kampus. Kami mendukung UMKM lokal agar lebih dikenal oleh mahasiswa.
+</p>
+<p>
+    <strong>Kelompok 1 - Tugas Akhir Rekaya Perangkat Lunak</strong>
+</p>
+<p>
+    Anggota Kelompok:
+    <br>1. HARIS RIZKI SAEFULLAH (240511047)
+    <br>2. BAGHIZ ABHISTA AISAL (240511132)
+    <br>3. SALWA DELLA AMALIA (240511150)
+    <br>4. NAJWA AZIZAH (240511114)
+    <br>5. IBNU SHIDQI ALFARISI (240511176)
+</p>
+                    <div class="tentang-features">
+                        <div><i class="fas fa-check-circle"></i> 10+ UMKM Tersedia</div>
+                        <div><i class="fas fa-check-circle"></i> Update Menu Terbaru</div>
+                        <div><i class="fas fa-check-circle"></i> Harga Terjangkau</div>
+                        <div><i class="fas fa-check-circle"></i> Lokasi Dekat Kampus</div>
+                    </div>
+                </div>
+                <div class="tentang-image">
+                    <img src="assets/images/logo/logo-kelompok.png" alt="Logo Kelompok" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- ============================================================
+    LOKASI PUSAT KULINER
+    ============================================================ -->
+    <section id="lokasi" class="lokasi-section">
+        <div class="container">
+            <div class="lokasi-card-utama">
+                <div class="lokasi-icon-besar">
+                    <i class="fas fa-location-dot"></i>
+                </div>
+                <h2>📍 Pusat Kuliner <span class="highlight">UMKM UMC</span></h2>
+                <p class="alamat-utama">
+                    <i class="fas fa-map-pin"></i> 
+                    Universitas Muhammadiyah Cirebon
+                </p>
+                <p class="alamat-deskripsi">
+                    Temukan berbagai jajanan dan makanan khas di sekitar kampus UMC.
+                    Semua UMKM berada dalam satu kawasan yang mudah dijangkau.
+                </p>
+                <a href="https://www.google.com/maps?q=Universitas+Muhammadiyah+Cirebon" 
+                   target="_blank" 
+                   class="btn-google-maps">
+                    <i class="fas fa-map-marked-alt"></i> Buka di Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="kontak-section">
+        <div class="container">
+            <h2>Hubungi <span class="highlight">Kami</span></h2>
+            <div class="kontak-content">
+                <div class="kontak-info">
+                    <div><i class="fas fa-map-marker-alt"></i> Universitas Muhammadiyah Cirebon</div>
+                    <div><i class="fas fa-phone"></i> +62 812-3456-7890</div>
+                    <div><i class="fas fa-envelope"></i> jajanyukumkmumc@gmail.com</div>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- ============================================================
+    LOKASI PUSAT KULINER UMKM UMC
+    ============================================================ -->
+    <section id="lokasi" class="lokasi-umum-section">
+        <div class="container">
+            <div class="lokasi-umum-wrapper">
+                <div class="lokasi-umum-icon">
+                    <i class="fas fa-map-pin"></i>
+                </div>
+                <div class="lokasi-umum-content">
+                    <h2>📍 <span class="highlight">Pusat Kuliner</span> UMKM UMC</h2>
+                    <p class="lokasi-umum-alamat">
+                        <i class="fas fa-map-marker-alt"></i> 
+                        Universitas Muhammadiyah Cirebon
+                    </p>
+                    <p class="lokasi-umum-desc">
+                        Temukan berbagai jajanan dan makanan khas di sekitar kampus UMC. 
+                        Semua UMKM berada dalam satu kawasan yang mudah dijangkau.
+                    </p>
+                    <a href="https://www.google.com/maps?q=Universitas+Muhammadiyah+Cirebon" 
+                       target="_blank" 
+                       class="btn-maps">
+                        <i class="fas fa-location-dot"></i> Buka di Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- ============================================================
+    ULASAN PENGUNJUNG
+    ============================================================ -->
+    <section id="ulasan" class="ulasan-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>💬 Ulasan <span class="highlight">Pengunjung</span></h2>
+                <p>Lihat apa kata mahasiswa tentang UMKM favorit mereka</p>
+            </div>
+            <div class="ulasan-grid" id="ulasanGrid">
+                <!-- Ulasan akan muncul di sini -->
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>
+                &copy; 2026 <strong>Jajan Yuk di UMKM UMC</strong> |
+                Dibuat dengan ❤️ oleh <strong>Kelompok 1</strong>
+            </p>
+        </div>
+    </footer>
+
+        <!-- ===== MODAL POP-UP ===== -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <div id="modalBody">
+                <!-- Isi modal akan diisi oleh JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script src="data-kantin.js"></script>
+    <script src="script.js"></script>
+
+              
+</body>
+</html>
